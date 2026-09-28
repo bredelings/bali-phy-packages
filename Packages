@@ -1,12 +1,12 @@
 [
     {
         "Package": "BES",
-        "Version": "0.2.0",
+        "Version": "0.2.1",
+        "Maintainer": "Ben Redelings <benjamin.redelings@gmail.com>",
         "Description": "Estimate self-fertilization rates and other mating system parameters",
         "Homepage": "https://github.com/bredelings/BayesianEstimatorSelfing",
-        "Maintainer": "Ben Redelings <benjamin.redelings@gmail.com>",
-        "SHA1": "54011efa81cee829d1b73567ced2e44728437493",
-        "SHA256": "a3234653bd02c939ef758f7c33a3dd32035468baa9c271622c069e5711ec95b5",
-        "MD5sum": "fe25c31ae849e934a1b76d419b96bd65"
-    }
+        "SHA1": "6484403a7b0b9be8068e54a73df70eccb11ed5ab",
+        "SHA256": "c9e3016d91125f8afe3dfb9e31425f6bda13ae610b08c9a786e848750ac90550",
+        "MD5sum": "593ecf6b747c47a0bee7b6c4b886e126"
+   }
 ]
